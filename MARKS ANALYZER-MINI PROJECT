@@ -1,0 +1,53 @@
+# JUNE 9,2026
+#MARKS ANALYZER
+print("--------REPORT CARD--------")
+student_name = input("STUDENT NAME:")
+print("Name of Student:",student_name)
+num_of_subjects = int(input("NO. OF SUBJECTS:"))
+marks = []
+for i in range(num_of_subjects):
+    mark = int(input("enter mark:"))
+    marks.append(mark)
+
+#Finding total
+total = 0 
+for i in marks:
+    total = total+i
+print("Total:",total)
+
+#finding average value
+average = total/len(marks)
+print("Average",average)
+
+#finding highest value
+highest = marks[0]
+for i in marks:
+    if i > highest:
+        highest = i
+print("Highest:",highest)
+
+#finding lowest value
+lowest = marks[0]
+
+for i in marks:
+    if i < lowest:
+        lowest = i
+print("Lowest:",lowest)
+
+#FINDING PASS OR FAIL
+passingmark = 40 
+fail = False
+
+for mark in marks:
+    if mark < passingmark:
+        fail = True
+
+if fail:
+    print("RESULT: FAIL")
+else:
+    print("RESULT: PASS")
+
+
+######################################################
+######################################################
+######################################################
